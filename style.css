@@ -1,0 +1,58 @@
+:root{
+    --background-color:rgba(18, 19, 42, 1);
+    --text-color:white;
+    --logo-color:rgba(190, 26, 247, 1);
+}
+/* var(--background-color) */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background: rgba(18, 19, 42, 1);
+   height: 100vh;
+}
+header{
+    background-color: red;
+    display: flex;
+    justify-content: space-around;
+    height: 5%;
+
+}
+.logo{
+    background: salmon;
+    display: flex;
+    align-items: center;
+}
+ul{
+    
+    width: 50%;
+    background: green;
+    list-style: none;
+    display: flex;
+   flex-direction: row;
+   justify-content:space-between ;
+   align-items: center;
+   
+  
+}
+li{
+    background-color: tomato;
+}
+a{
+    text-decoration: none;
+    
+}
+.signin{
+    all: unset;
+    width: 10%;
+    background-color:var(--background-color) ;
+    color: var(--text-color);
+    font-style: none;
+    text-align: center;
+}
+span{
+    height: 50px;
+}
