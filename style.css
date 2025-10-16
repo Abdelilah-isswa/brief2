@@ -330,12 +330,14 @@ max-width: 1200px;
 }
 .container-roadmap-sec-part{
     height: 50%;
-    background-color: green;
+    background-color: rgba(18, 19, 42, 1);
+    display: flex;
+    flex-direction: row;
 }
 
 .container-roadmap-first-part {
     height: 50%;
-    background-color: red;
+    background-color: rgba(18, 19, 42, 1);
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -351,7 +353,7 @@ max-width: 1200px;
     height: 90%;
 }
 .container-roadmap-first-part .point{
-    height: 5%;
+    height: 3%;
     width: 75%;
     background-color: rgb(255, 255, 255);
     border-radius: 10px;
@@ -363,18 +365,18 @@ max-width: 1200px;
 .point .circl1{
     height: 40px;
     width:40px;
-    background-color: yellow;
+    background-color: rgba(158, 24, 208, 1);
     border-radius: 20px;
 }
 .point .circl2{
     height: 40px;
     width:40px;
-    background-color: yellow;
+    background-color: rgba(158, 24, 208, 1);
     border-radius: 20px;
 }
 .point .circl3{
    height: 40px;
     width:40px;
-    background-color: yellow;
+    background-color: rgba(158, 24, 208, 1);
     border-radius: 20px;
 }
