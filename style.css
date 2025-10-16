@@ -1,9 +1,3 @@
-:root{
-    --background-color:rgba(18, 19, 42, 1);
-    --text-color:white;
-    --logo-color:rgba(190, 26, 247, 1);
-}
-/* var(--background-color) */
 *{
     padding: 0;
     margin: 0;
@@ -11,48 +5,376 @@
 
 }
 body{
-    background: rgba(18, 19, 42, 1);
-   height: 100vh;
-}
-header{
-    background-color: red;
-    display: flex;
-    justify-content: space-around;
-    height: 5%;
-
-}
-.logo{
-    background: salmon;
-    display: flex;
-    align-items: center;
-}
-ul{
     
-    width: 50%;
-    background: green;
-    list-style: none;
-    display: flex;
-   flex-direction: row;
-   justify-content:space-between ;
+    background-color:rgba(18, 19, 42, 1) ;
+    height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
    align-items: center;
-   
+  
+  
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+nav{
+    /* background-color: rgba(255, 255, 255, 0.955); */
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10%;
   
 }
-li{
-    background-color: tomato;
+.hero{
+    width: 100%;
+    max-width: 1200px;
 }
-a{
-    text-decoration: none;
+.section2{
+   
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: none;
     
 }
-.signin{
-    all: unset;
-    width: 10%;
-    background-color:var(--background-color) ;
-    color: var(--text-color);
-    font-style: none;
-    text-align: center;
+.section2 ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
 }
-span{
+.section2 ul li a{
+    width: 100%;
+}
+
+nav ul{
+    /* background-color: rgba(255, 0, 0, 0.772); */
+    width: 100%;
+    list-style: none;
+height: 100%;
+display:flex;
+justify-content: space-around;
+align-items: center;
+    
+}
+nav ul a {
+    text-decoration: none;
+    color: white;
+    /* background-color: aquamarine; */
+    height: 100%;
+    padding: 10px;
+    font-weight: bold;
+   
+}
+nav ul a:hover {
+    text-decoration: none;
+    /* background-color: aqua; */
+     border-bottom: 2px solid rgb(255, 255, 255);
+}
+nav .logo{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+   
+}
+ nav .sign-in{
+    width: 150px;
+    padding: 10px;
+    color: white;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border: 2px solid ;
+}
+.logo span{
+    color: rgba(190, 26, 247, 1);
+}
+/* pourquoi page */
+.hero{
+    height: 100%;
+    
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+  
+}
+.hero-left{
+   
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: white;
+}
+.hero-left h1{
+font-size: 4rem;
+
+height: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+font-weight: bold;
+
+
+}
+.hero-chiled{
+    
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+ p{
+    align-self: flex-end;
+}
+.hero-right{
+    height: 100px;
+   
+    width: 50%;
+    height: 100%;
+}
+.btn-hero{
+  
     height: 50px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: 2px solid rgb(255, 255, 255);
+    font-weight: bold;
+}
+.btn-hero:hover{
+  
+    height: 50px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    background-color: white;
+    border: 2px solid rgb(255, 255, 255);
+    font-weight: bold;
+}
+ nav .sign-in:hover{
+    width: 150px;
+    padding: 10px;
+    color: white;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+     background-color: white;
+    color: black;
+}
+.son h3 ,p{
+    color: azure;
+}
+.communaute h1{
+    color: white;
+}
+/* ................... */
+.communaute{
+    height: 100%;
+    width: 100%;
+   
+    display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   align-items: center;
+   max-width: 1200px;
+   
+}
+.son1{
+height: 40%;
+
+display: flex;
+justify-content: space-around;
+align-items: center;
+width: 100%;
+}
+.son1 .son{
+background-color: rgba(158, 24, 208, 0.3);
+width: 25%;
+height: 80%;
+
+}
+.son2{
+height: 40%;
+
+display: flex;
+justify-content: space-around;
+align-items: center;
+width: 100%;
+}
+.son2 .son{
+background-color: rgba(158, 24, 208, 0.3);
+width: 30%;
+width: 25%;
+height: 80%;
+}
+.son{
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+/* contact */
+.contacter{
+    background-color: rgba(18, 19, 42, 1);
+    height: 100%;
+    width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+align-items: center;
+    max-width: 1200px;
+
+}
+.contacter h1{
+    position: relative;
+    left: 0px;
+    color: azure;
+
+}
+label{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+}
+form{
+    
+    height: 50%;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+form label{
+   
+}
+form input{
+   
+    height: 20%;
+}
+.info-enter{
+    background-color: rgba(158, 24, 208, 1);
+    height: 80%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 10px;
+}
+#nom ,#email{
+    color: black;
+    width: 50%;
+}
+.message input{
+    height: 80%;
+    width: 90%;
+   border-radius: 10px;
+}
+.sujet{
+    
+    width: 60%;
+    display: flex;
+    justify-content: space-around;
+}
+.sujet p{
+    font-size: 25px;
+    font-weight: bold;
+}
+.send_btn{
+    background-color: rgba(158, 24, 208, 1);
+    width: 100px;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+border-radius: 10px;    
+}
+.message{
+   
+    height: 30%;
+    width: 60%;
+}
+.message label{
+    height: 100%;
+}
+/* road map */
+.container-roadmap{
+height: 100%;
+width: 100%;
+background-color: brown;
+max-width: 1200px;
+}
+.container-roadmap-sec-part{
+    height: 50%;
+    background-color: green;
+}
+
+.container-roadmap-first-part {
+    height: 50%;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+   
+}
+.container-roadmap-first-part h1{
+   color: white;
+   font-size: 40px;
+   
+}
+.son1{
+    height: 90%;
+}
+.container-roadmap-first-part .point{
+    height: 5%;
+    width: 75%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.point .circl1{
+    height: 40px;
+    width:40px;
+    background-color: yellow;
+    border-radius: 20px;
+}
+.point .circl2{
+    height: 40px;
+    width:40px;
+    background-color: yellow;
+    border-radius: 20px;
+}
+.point .circl3{
+   height: 40px;
+    width:40px;
+    background-color: yellow;
+    border-radius: 20px;
 }
